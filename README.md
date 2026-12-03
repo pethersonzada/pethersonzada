@@ -76,4 +76,7 @@
   <p>
     <img width="100%" src="./assets/github-stats/activity.svg" alt="Gráfico de contribuições" />
   </p>
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=pethersonzada&amp;label=Visualiza%C3%A7%C3%B5es%20do%20perfil&amp;color=8957e5&amp;style=flat" alt="Visualizações do perfil" />
+  </p>
 </div>
