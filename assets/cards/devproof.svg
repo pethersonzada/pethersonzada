@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="138" viewBox="0 0 410 138" role="img" aria-label="DevProof: evidências técnicas rastreáveis de repositórios. Next.js, TypeScript e GitHub API.">
+  <title>DevProof: evidências técnicas rastreáveis de repositórios. Next.js, TypeScript e GitHub API.</title>
+  <rect x="0.5" y="0.5" width="409" height="137" rx="10" fill="#161B22" stroke="#30363D"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="20" y="19" width="28" height="3" rx="1.5" fill="#38BDF8"/>
+    <text x="20" y="51" font-size="23" font-weight="700" fill="#F0F6FC" text-anchor="start">DevProof</text>
+    <path d="M377 25h13v13m0-13-14 14" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="20" y="75" font-size="13.5" font-weight="400" fill="#8B949E" text-anchor="start">Evidências técnicas rastreáveis do GitHub</text>
+    <path d="M20 86H390" stroke="#30363D"/>
+    <rect x="20" y="96" width="65" height="25" rx="12.5" fill="#0D1117" stroke="#30363D"/>
+    <text x="52.5" y="112.7" font-size="12" font-weight="600" fill="#38BDF8" text-anchor="middle">Next.js</text>
+    <rect x="92" y="96" width="91" height="25" rx="12.5" fill="#0D1117" stroke="#30363D"/>
+    <text x="137.5" y="112.7" font-size="12" font-weight="600" fill="#38BDF8" text-anchor="middle">TypeScript</text>
+    <rect x="190" y="96" width="92" height="25" rx="12.5" fill="#0D1117" stroke="#30363D"/>
+    <text x="236" y="112.7" font-size="12" font-weight="600" fill="#7EE787" text-anchor="middle">GitHub API</text>
+  </g>
+</svg>
