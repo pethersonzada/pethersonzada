@@ -62,7 +62,7 @@
 <hr/>
 
 <div align="center">
-  <h2>Estatísticas no GitHub</h2>
+  <h2>Estatísticas no GitHub &nbsp; <img src="https://komarev.com/ghpvc/?username=pethersonzada&amp;label=Visualiza%C3%A7%C3%B5es&amp;color=51418c&amp;style=flat-square" height="18" alt="Visualizações do perfil" /></h2>
 
   <p>
     <img width="49%" src="./assets/github-stats/stats.svg" alt="Estatísticas do GitHub" />
@@ -75,8 +75,5 @@
 
   <p>
     <img width="100%" src="./assets/github-stats/activity.svg" alt="Gráfico de contribuições" />
-  </p>
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=pethersonzada&amp;label=Visualiza%C3%A7%C3%B5es%20do%20perfil&amp;color=8957e5&amp;style=flat" alt="Visualizações do perfil" />
   </p>
 </div>
