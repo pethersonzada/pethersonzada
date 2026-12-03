@@ -182,6 +182,6 @@ jobs:
             echo "Cards unchanged"
             exit 0
           fi
-          git commit -m "chore: update profile statistics"
+          git commit -m "Atualiza as estatísticas do perfil"
           git pull --rebase origin main
           git push origin HEAD:main
