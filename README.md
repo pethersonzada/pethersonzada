@@ -52,7 +52,7 @@
 
 <div align="center">
   <h2>Estatísticas no GitHub</h2>
-  <p><img src="https://pethersonzada-profile-counter.vercel.app/api/views" height="22" alt="Visualizações do perfil" /></p>
+  <p><img src="https://pethersonzada-profile-counter.vercel.app/api/views" height="36" alt="Visualizações do perfil" /></p>
 
   <p>
     <img width="49%" src="./assets/github-stats/stats.svg" alt="Estatísticas do GitHub" />
