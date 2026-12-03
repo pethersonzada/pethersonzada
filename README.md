@@ -62,7 +62,7 @@
 <hr/>
 
 <div align="center">
-  <h2>Estatísticas no GitHub &nbsp; <img src="https://komarev.com/ghpvc/?username=pethersonzada&amp;label=Visualiza%C3%A7%C3%B5es&amp;color=51418c&amp;style=flat-square" height="18" alt="Visualizações do perfil" /></h2>
+  <h2>Estatísticas no GitHub &nbsp; <img src="https://pethersonzada-profile-counter.vercel.app/api/views" height="25" alt="Visualizações do perfil" /></h2>
 
   <p>
     <img width="49%" src="./assets/github-stats/stats.svg" alt="Estatísticas do GitHub" />
