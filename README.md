@@ -13,22 +13,40 @@ Hoje, busco oportunidades de estágio ou desenvolvimento Full Stack júnior.
 
 ## Projetos em destaque
 
-**[BeVans](https://github.com/pethersonzada/bevans-frontend)** · *React Native, Spring Boot, PostgreSQL*  
-Ecossistema para gestão de transporte universitário com otimização de rotas via OR-Tools e rastreamento em tempo real.
+### BeVans
 
-**[RM Control](https://github.com/pethersonzada/rm-control-frontend)** · *React, FastAPI, PostgreSQL*  
-Sistema de gestão operacional para controle de divergências logísticas, parser de chamados e geração de planilhas Excel no formato institucional.
+Plataforma para gestão de transporte universitário com aplicativo mobile em React Native e Expo, API em Java e Spring Boot, WebApp em Next.js e agente de suporte. Otimização de rotas com Google OR-Tools e rastreamento em tempo real.
 
-**[DevProof](https://github.com/pethersonzada/devproof)** · *Next.js, TypeScript, GitHub API*  
-Plataforma que analisa repositórios públicos para gerar evidências técnicas rastreáveis de testes, CI/CD e arquitetura.
+[Mobile](https://github.com/pethersonzada/bevans-frontend) · [API](https://github.com/pethersonzada/bevans-backend) · [WebApp](https://github.com/pethersonzada/bevans-webapp) · [Agente](https://github.com/pethersonzada/bevans-agente)
 
-**[Face Recognition Studio](https://github.com/pethersonzada/face-recognition-desktop)** · *Python, OpenCV, SQLite*  
-Aplicação desktop para registro de presença por biometria facial local e exportação de relatórios.
+### RM Control
+
+Sistema de gestão operacional e auditoria logística em React, FastAPI e PostgreSQL, com parser automático de chamados, controle de divergências e geração de planilhas Excel no formato institucional.
+
+[Frontend](https://github.com/pethersonzada/rm-control-frontend) · [Backend](https://github.com/pethersonzada/rm-control-backend)
+
+### DevProof
+
+Plataforma em Next.js e TypeScript integrada à API do GitHub para transformar repositórios em evidências técnicas rastreáveis de testes, CI/CD e arquitetura.
+
+[Repositório](https://github.com/pethersonzada/devproof)
+
+### Face Recognition Studio
+
+Aplicação desktop em Python, OpenCV e SQLite para registro de presença por biometria facial local e exportação de relatórios.
+
+[Repositório](https://github.com/pethersonzada/face-recognition-desktop)
 
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,java,spring,python,fastapi,postgres,docker&amp;theme=dark&amp;perline=10" width="480" alt="TypeScript, Next.js, React, Tailwind CSS, Java, Spring Boot, Python, FastAPI, PostgreSQL e Docker" />
+  <strong>Desenvolvimento &amp; Dados</strong><br />
+  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,java,spring,python,fastapi,postgres,firebase,supabase&amp;theme=dark&amp;perline=12" width="576" alt="TypeScript, JavaScript, Next.js, React, Tailwind CSS, Java, Spring Boot, Python, FastAPI, PostgreSQL, Firebase e Supabase" />
+</p>
+
+<p align="center">
+  <strong>Visão Computacional, Cloud &amp; Ferramentas</strong><br />
+  <img src="https://skillicons.dev/icons?i=opencv,tensorflow,docker,githubactions,git,linux,aws,figma,postman&amp;theme=dark&amp;perline=9" width="432" alt="OpenCV, TensorFlow, Docker, GitHub Actions, Git, Linux, AWS, Figma e Postman" />
 </p>
 
 <p align="center">
