@@ -13,7 +13,8 @@ Hoje, busco oportunidades de estágio ou desenvolvimento Full Stack júnior.
 
 ## Projetos em destaque
 
-<table>
+<div align="center">
+<table align="center">
   <tr>
     <td align="center" valign="middle" width="64">
       <img src="./assets/projects/bevans.png" width="48" height="48" alt="Logo de BeVans" />
@@ -59,6 +60,7 @@ Hoje, busco oportunidades de estágio ou desenvolvimento Full Stack júnior.
     </td>
   </tr>
 </table>
+</div>
 
 ## Stack
 
