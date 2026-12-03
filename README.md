@@ -2,10 +2,10 @@
   <img src="./assets/profile-banner-clean-v3.svg" width="100%" alt="Petherson | Desenvolvedor Full Stack" />
 
   <p>
-    Desenvolvedor Full Stack focado na construção de aplicações web e mobile escaláveis, APIs robustas e soluções aplicadas de Inteligência Artificial e Visão Computacional.
+    Estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor Full Stack. Desenvolvo aplicações web e mobile, APIs e soluções que integram Inteligência Artificial e Visão Computacional.
   </p>
 
-  <h3>Fale Comigo!</h3>
+  <h3>Contato</h3>
 
   <p>
     <a href="https://petherson-dev.vercel.app/" title="Portfólio"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" height="38" alt="Portfólio" /></a>&nbsp;&nbsp;
@@ -56,5 +56,24 @@
   <p>
     <img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,postman,figma&theme=dark" alt="DevOps e Ferramentas" />
     <img src="./assets/tech-oracle-square-v2.svg" width="48" height="48" alt="Oracle Cloud" title="Oracle Cloud" />
+  </p>
+</div>
+
+<hr/>
+
+<div align="center">
+  <h2>Estatísticas no GitHub</h2>
+
+  <p>
+    <img width="49%" src="./assets/github-stats/stats.svg" alt="Estatísticas do GitHub" />
+    <img width="49%" src="./assets/github-stats/languages.svg" alt="Linguagens mais utilizadas" />
+  </p>
+
+  <p>
+    <img width="85%" src="./assets/github-stats/streak.svg" alt="Sequência de contribuições" />
+  </p>
+
+  <p>
+    <img width="100%" src="./assets/github-stats/activity.svg" alt="Gráfico de contribuições" />
   </p>
 </div>
