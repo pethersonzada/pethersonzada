@@ -3,27 +3,21 @@
 </p>
 
 <p align="center">
-  <sub>Desenvolvedor Full Stack web e mobile · TypeScript, Next.js, React Native, Java (Spring Boot) e Python</sub>
-</p>
-
-<p align="center">
   <a href="https://petherson-dev.vercel.app/"><img src="./assets/ui/portfolio-button.svg" width="22%" alt="Portfólio" /></a>
   <a href="https://www.linkedin.com/in/pethersonzada/"><img src="./assets/ui/linkedin-button.svg" width="22%" alt="LinkedIn" /></a>
   <a href="mailto:pethersonzada@gmail.com"><img src="./assets/ui/email-button.svg" width="22%" alt="E-mail" /></a>
 </p>
 
+Construo sistemas web, aplicativos mobile e automações operacionais de ponta a ponta, da interface às regras de negócio.  
+Hoje, busco oportunidades de estágio ou desenvolvimento Full Stack júnior.
+
 ## Projetos em destaque
 
-<p align="center">
-  <a href="https://github.com/pethersonzada/bevans-frontend"><img src="./assets/cards/bevans.svg" width="48%" alt="BeVans: transporte estudantil, otimização de rotas e GPS. React Native, Spring Boot e PostgreSQL." /></a>
-  <a href="https://github.com/pethersonzada/rm-control-frontend"><img src="./assets/cards/rm-control.svg" width="48%" alt="RM Control: gestão logística, importação de planilhas e divergências. React, FastAPI e PostgreSQL." /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/pethersonzada/devproof"><img src="./assets/cards/devproof.svg" width="48%" alt="DevProof: evidências técnicas rastreáveis de repositórios. Next.js, TypeScript e GitHub API." /></a>
-  <a href="https://github.com/pethersonzada/face-recognition-desktop"><img src="./assets/cards/face-recognition.svg" width="48%" alt="Face Recognition: registro de presença por visão computacional. Python, OpenCV e SQLite." /></a>
-</p>
+- **[BeVans](https://github.com/pethersonzada/bevans-frontend)** — App mobile (`React Native`) e API (`Spring Boot`) para rotas universitárias, com otimização de itinerários via OR-Tools e rastreamento em tempo real.
+- **[RM Control](https://github.com/pethersonzada/rm-control-frontend)** — Sistema interno (`React` + `FastAPI`) para controle de divergências logísticas, parser de chamados e geração de planilhas Excel no formato institucional.
+- **[DevProof](https://github.com/pethersonzada/devproof)** — Ferramenta em `Next.js` que analisa repositórios via API do GitHub para gerar evidências técnicas rastreáveis de testes, CI e arquitetura.
+- **[Face Recognition Studio](https://github.com/pethersonzada/face-recognition-desktop)** — Aplicação desktop em `Python` e `OpenCV` para registro de presença por biometria facial local e exportação de relatórios.
 
 <p align="center">
-  <img src="./assets/cards/stack-card.svg" width="48%" alt="Stack principal: TypeScript, Next.js, React, React Native, Expo, Tailwind CSS, Java, Spring Boot, Python, FastAPI, PostgreSQL, Firebase, Docker, GitHub Actions e Linux." />
-  <img src="./assets/github-stats/languages.svg" width="48%" alt="Linguagens mais utilizadas por volume de código em repositórios públicos próprios" />
+  <img src="./assets/github-stats/languages.svg" width="410" alt="Linguagens mais utilizadas por volume de código em repositórios públicos próprios" />
 </p>
