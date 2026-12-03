@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="138" viewBox="0 0 410 138" role="img" aria-label="RM Control: gestão logística, importação de planilhas e divergências. React, FastAPI e PostgreSQL.">
+  <title>RM Control: gestão logística, importação de planilhas e divergências. React, FastAPI e PostgreSQL.</title>
+  <rect x="0.5" y="0.5" width="409" height="137" rx="10" fill="#161B22" stroke="#30363D"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="20" y="19" width="28" height="3" rx="1.5" fill="#38BDF8"/>
+    <text x="20" y="51" font-size="23" font-weight="700" fill="#F0F6FC" text-anchor="start">RM Control</text>
+    <path d="M377 25h13v13m0-13-14 14" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="20" y="75" font-size="13.5" font-weight="400" fill="#8B949E" text-anchor="start">Gestão logística, planilhas e divergências</text>
+    <path d="M20 86H390" stroke="#30363D"/>
+    <rect x="20" y="96" width="57" height="25" rx="12.5" fill="#0D1117" stroke="#30363D"/>
+    <text x="48.5" y="112.7" font-size="12" font-weight="600" fill="#38BDF8" text-anchor="middle">React</text>
+    <rect x="84" y="96" width="70" height="25" rx="12.5" fill="#0D1117" stroke="#30363D"/>
+    <text x="119" y="112.7" font-size="12" font-weight="600" fill="#7EE787" text-anchor="middle">FastAPI</text>
+    <rect x="161" y="96" width="94" height="25" rx="12.5" fill="#0D1117" stroke="#30363D"/>
+    <text x="208" y="112.7" font-size="12" font-weight="600" fill="#38BDF8" text-anchor="middle">PostgreSQL</text>
+  </g>
+</svg>
