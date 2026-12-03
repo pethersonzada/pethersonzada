@@ -54,9 +54,9 @@ Hoje, busco oportunidades de estágio ou desenvolvimento Full Stack júnior.
     </td>
     <td align="left" valign="middle">
       <strong>Face Recognition Studio</strong><br />
-      Registro de presença por biometria facial local e exportação de relatórios.<br />
-      <a href="https://github.com/pethersonzada/face-recognition-desktop">Desktop</a><br />
-      <sub>Python, OpenCV, SQLite</sub>
+      Registro de presença por biometria facial local, relatórios e site com API para solicitações comerciais.<br />
+      <a href="https://github.com/pethersonzada/face-recognition-desktop">Desktop</a> · <a href="https://github.com/pethersonzada/face-recognition-frontend">Frontend</a> · <a href="https://github.com/pethersonzada/face-recognition-backend">Backend</a><br />
+      <sub>Python, OpenCV, SQLite, Next.js, FastAPI</sub>
     </td>
   </tr>
 </table>
@@ -66,7 +66,8 @@ Hoje, busco oportunidades de estágio ou desenvolvimento Full Stack júnior.
 
 <p align="center">
   <strong>Desenvolvimento &amp; Dados</strong><br />
-  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,java,spring,python,fastapi,postgres,firebase,supabase&amp;theme=dark&amp;perline=12" width="576" alt="TypeScript, JavaScript, Next.js, React, Tailwind CSS, Java, Spring Boot, Python, FastAPI, PostgreSQL, Firebase e Supabase" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,java&amp;theme=dark&amp;perline=6" width="288" alt="TypeScript, JavaScript, Next.js, React, Tailwind CSS e Java" /><br />
+  <img src="https://skillicons.dev/icons?i=spring,python,fastapi,postgres,firebase,supabase&amp;theme=dark&amp;perline=6" width="288" alt="Spring Boot, Python, FastAPI, PostgreSQL, Firebase e Supabase" />
 </p>
 
 <p align="center">
