@@ -72,7 +72,8 @@ Hoje, busco oportunidades de estágio ou desenvolvimento Full Stack júnior.
 
 <p align="center">
   <strong>Visão Computacional, Cloud &amp; Ferramentas</strong><br />
-  <img src="https://skillicons.dev/icons?i=opencv,tensorflow,docker,githubactions,git,linux,aws,figma,postman&amp;theme=dark&amp;perline=9" width="432" alt="OpenCV, TensorFlow, Docker, GitHub Actions, Git, Linux, AWS, Figma e Postman" />
+  <img src="https://skillicons.dev/icons?i=opencv,tensorflow,docker,githubactions,git,linux&amp;theme=dark&amp;perline=6" width="288" alt="OpenCV, TensorFlow, Docker, GitHub Actions, Git e Linux" /><br />
+  <img src="https://skillicons.dev/icons?i=aws,figma,postman&amp;theme=dark&amp;perline=3" width="144" alt="AWS, Figma e Postman" />
 </p>
 
 <p align="center">
