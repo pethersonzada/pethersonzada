@@ -13,29 +13,52 @@ Hoje, busco oportunidades de estágio ou desenvolvimento Full Stack júnior.
 
 ## Projetos em destaque
 
-### BeVans
-
-Plataforma para gestão de transporte universitário com aplicativo mobile em React Native e Expo, API em Java e Spring Boot, WebApp em Next.js e agente de suporte. Otimização de rotas com Google OR-Tools e rastreamento em tempo real.
-
-[Mobile](https://github.com/pethersonzada/bevans-frontend) · [API](https://github.com/pethersonzada/bevans-backend) · [WebApp](https://github.com/pethersonzada/bevans-webapp) · [Agente](https://github.com/pethersonzada/bevans-agente)
-
-### RM Control
-
-Sistema de gestão operacional e auditoria logística em React, FastAPI e PostgreSQL, com parser automático de chamados, controle de divergências e geração de planilhas Excel no formato institucional.
-
-[Frontend](https://github.com/pethersonzada/rm-control-frontend) · [Backend](https://github.com/pethersonzada/rm-control-backend)
-
-### DevProof
-
-Plataforma em Next.js e TypeScript integrada à API do GitHub para transformar repositórios em evidências técnicas rastreáveis de testes, CI/CD e arquitetura.
-
-[Repositório](https://github.com/pethersonzada/devproof)
-
-### Face Recognition Studio
-
-Aplicação desktop em Python, OpenCV e SQLite para registro de presença por biometria facial local e exportação de relatórios.
-
-[Repositório](https://github.com/pethersonzada/face-recognition-desktop)
+<table>
+  <tr>
+    <td align="center" valign="middle" width="64">
+      <img src="./assets/projects/bevans.png" width="48" height="48" alt="Logo de BeVans" />
+    </td>
+    <td align="left" valign="middle">
+      <strong>BeVans</strong><br />
+      Gestão de transporte universitário com otimização de rotas e rastreamento em tempo real.<br />
+      <a href="https://github.com/pethersonzada/bevans-frontend">Mobile</a> · <a href="https://github.com/pethersonzada/bevans-backend">API</a> · <a href="https://github.com/pethersonzada/bevans-webapp">WebApp</a> · <a href="https://github.com/pethersonzada/bevans-agente">Agente</a><br />
+      <sub>React Native, Expo, Spring Boot, Next.js, PostgreSQL, OR-Tools</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="64">
+      <img src="./assets/projects/rm-control.png" width="48" alt="Logo de RM Control" />
+    </td>
+    <td align="left" valign="middle">
+      <strong>RM Control</strong><br />
+      Gestão e auditoria de divergências logísticas, com parser de chamados e planilhas Excel.<br />
+      <a href="https://github.com/pethersonzada/rm-control-frontend">Frontend</a> · <a href="https://github.com/pethersonzada/rm-control-backend">Backend</a><br />
+      <sub>React, FastAPI, PostgreSQL</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="64">
+      <img src="./assets/projects/devproof.svg" width="48" height="48" alt="Logo de DevProof" />
+    </td>
+    <td align="left" valign="middle">
+      <strong>DevProof</strong><br />
+      Transforma repositórios públicos em evidências técnicas rastreáveis de testes, CI/CD e arquitetura.<br />
+      <a href="https://github.com/pethersonzada/devproof">Repositório</a><br />
+      <sub>Next.js, TypeScript, GitHub API</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="64">
+      <img src="./assets/projects/face-recognition.svg" width="48" height="48" alt="Logo de Face Recognition Studio" />
+    </td>
+    <td align="left" valign="middle">
+      <strong>Face Recognition Studio</strong><br />
+      Registro de presença por biometria facial local e exportação de relatórios.<br />
+      <a href="https://github.com/pethersonzada/face-recognition-desktop">Desktop</a><br />
+      <sub>Python, OpenCV, SQLite</sub>
+    </td>
+  </tr>
+</table>
 
 ## Stack
 
