@@ -1,0 +1,187 @@
+name: Update profile statistics
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-stats.yml"
+      - "README.md"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Generate local SVG cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_OWNER: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.parse
+          from collections import Counter
+          from datetime import date
+          from html import escape
+          from pathlib import Path
+
+          owner = os.environ["PROFILE_OWNER"]
+          token = os.environ["GH_TOKEN"]
+
+          def api(path, payload=None):
+              url = "https://api.github.com" + path
+              req = urllib.request.Request(url,
+                  data=json.dumps(payload).encode() if payload is not None else None,
+                  headers={"Authorization": "Bearer " + token,
+                           "Accept": "application/vnd.github+json",
+                           "Content-Type": "application/json",
+                           "User-Agent": "profile-stats"})
+              with urllib.request.urlopen(req, timeout=40) as res:
+                  return json.load(res)
+
+          query = """
+          query($login: String!) {
+            user(login: $login) {
+              contributionsCollection {
+                totalCommitContributions
+                totalPullRequestContributions
+                totalIssueContributions
+                contributionCalendar {
+                  totalContributions
+                  weeks { contributionDays { date contributionCount } }
+                }
+              }
+            }
+          }
+          """
+          result = api("/graphql", {"query": query, "variables": {"login": owner}})
+          if result.get("errors"):
+              raise RuntimeError(str(result["errors"]))
+          c = result["data"]["user"]["contributionsCollection"]
+          calendar = c["contributionCalendar"]
+          weeks = calendar["weeks"]
+          days = sorted((d["date"], d["contributionCount"])
+                        for w in weeks for d in w["contributionDays"])
+
+          repos = []
+          for page in range(1, 101):
+              batch = api("/users/" + urllib.parse.quote(owner) +
+                          "/repos?type=owner&per_page=100&page=" + str(page))
+              repos.extend(batch)
+              if len(batch) < 100:
+                  break
+          repos = [r for r in repos if not r["fork"] and not r["private"]]
+          languages = Counter()
+          for r in repos:
+              if r.get("language"):
+                  languages.update(api("/repos/" + r["full_name"] + "/languages"))
+          stars = sum(r["stargazers_count"] for r in repos)
+
+          best = run = 0
+          for day, count in days:
+              run = run + 1 if count else 0
+              best = max(best, run)
+          current = 0
+          for i, (day, count) in enumerate(reversed(days)):
+              if i == 0 and not count:
+                  continue
+              if not count:
+                  break
+              current += 1
+
+          bg, border, muted, fg, cyan, purple = "#0d1117", "#30363d", "#8b949e", "#e6edf3", "#00d9ff", "#a78bfa"
+          out = Path("assets/github-stats")
+          out.mkdir(parents=True, exist_ok=True)
+
+          def txt(x, y, value, size=13, color=fg, weight=400, anchor="start"):
+              return f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" font-weight="{weight}" text-anchor="{anchor}">{escape(str(value))}</text>'
+
+          def card(name, w, h, title, parts):
+              svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{escape(title)}">'
+                     f'<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="12" fill="{bg}" stroke="{border}"/>'
+                     '<g font-family="Segoe UI, Ubuntu, Arial, sans-serif">'
+                     + txt(20, 30, title, 16, cyan, 600) + "".join(parts) + "</g></svg>")
+              (out / name).write_text(svg, encoding="utf-8")
+
+          stats = [("Estrelas em repositórios públicos", stars),
+                   ("Commits (último ano)", c["totalCommitContributions"]),
+                   ("Pull requests (último ano)", c["totalPullRequestContributions"]),
+                   ("Issues (último ano)", c["totalIssueContributions"]),
+                   ("Repositórios públicos próprios", len(repos))]
+          parts = []
+          for i, (label, value) in enumerate(stats):
+              y = 60 + i * 25
+              parts.extend([txt(20, y, label, 13, muted), txt(390, y, value, 14, fg, 600, "end")])
+          card("stats.svg", 410, 192, "Estatísticas do GitHub", parts)
+
+          colors = ["#3178c6", "#f1e05a", "#3572a5", "#b07219", "#e34c26", "#a78bfa", "#00d9ff", "#8b949e"]
+          top = languages.most_common(7)
+          total = sum(languages.values())
+          other = total - sum(v for _, v in top)
+          if other:
+              top.append(("Outras", other))
+          parts = []
+          x = 20
+          if total:
+              for i, (label, value) in enumerate(top):
+                  width = 370 * value / total
+                  parts.append(f'<rect x="{x:.2f}" y="47" width="{width:.2f}" height="9" fill="{colors[i]}"/>')
+                  x += width
+              for i, (label, value) in enumerate(top):
+                  x = 20 + (i % 2) * 185
+                  y = 83 + (i // 2) * 25
+                  parts.extend([f'<circle cx="{x+5}" cy="{y-4}" r="4" fill="{colors[i]}"/>',
+                                txt(x+15, y, label, 12), txt(x+170, y, f"{100*value/total:.1f}%", 11, muted, 400, "end")])
+          else:
+              parts.append(txt(20, 80, "Sem linguagens públicas disponíveis.", 13, muted))
+          parts.append(txt(20, 180, "Por volume de código em repositórios públicos próprios", 10, muted))
+          card("languages.svg", 410, 192, "Linguagens mais utilizadas", parts)
+
+          parts = []
+          for x, label, value in [(120, "Contribuições no ano", calendar["totalContributions"]),
+                                  (350, "Sequência atual", current),
+                                  (580, "Maior sequência", best)]:
+              parts.extend([txt(x, 85, value, 31, purple if x == 350 else fg, 600, "middle"),
+                            txt(x, 110, label, 13, muted, 400, "middle")])
+          card("streak.svg", 700, 133, "Sequência de contribuições", parts)
+
+          counts = [sum(d["contributionCount"] for d in w["contributionDays"]) for w in weeks]
+          peak = max(counts + [1])
+          pts = [(24 + i * 652 / max(1, len(counts)-1), 143 - v * 95 / peak)
+                 for i, v in enumerate(counts)]
+          parts = []
+          for y in (48, 80, 112, 143):
+              parts.append(f'<path d="M24 {y} H676" stroke="{border}" stroke-dasharray="3 5"/>')
+          if pts:
+              line = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+              parts.append(f'<polygon points="24,143 {line} 676,143" fill="{purple}" opacity="0.12"/>')
+              parts.append(f'<polyline points="{line}" stroke="{cyan}" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>')
+          if days:
+              parts.extend([txt(24, 168, days[0][0], 11, muted), txt(676, 168, days[-1][0], 11, muted, 400, "end")])
+          card("activity.svg", 700, 181, "Atividade semanal de contribuições", parts)
+          PY
+
+      - name: Commit updated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-stats/
+          if git diff --cached --quiet; then
+            echo "Cards unchanged"
+            exit 0
+          fi
+          git commit -m "chore: update profile statistics"
+          git pull --rebase origin main
+          git push origin HEAD:main
