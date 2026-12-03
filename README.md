@@ -9,8 +9,7 @@
   <a href="https://www.instagram.com/pethersonzada/" title="Instagram"><img src="./assets/ui/instagram.svg" width="40" height="40" alt="Instagram" /></a>
 </p>
 
-Construo sistemas web, aplicativos mobile e automações operacionais de ponta a ponta, da interface às regras de negócio.  
-Hoje, busco oportunidades de estágio ou desenvolvimento Full Stack júnior.
+Construo sistemas web, aplicativos mobile e automações operacionais de ponta a ponta, da interface às regras de negócio.
 
 ## Projetos em destaque
 
