@@ -1,12 +1,11 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Miguel Petherson | Desenvolvedor Full Stack Júnior | Java, Spring Boot, TypeScript, React, Next.js e PostgreSQL" />
+  <img src="./assets/banner.svg?v=2" width="100%" alt="Miguel Petherson | Desenvolvedor Full Stack Júnior | Java, Spring Boot, TypeScript, React, Next.js e PostgreSQL" />
 </p>
 
 <p align="center">
-  <a href="https://petherson-dev.vercel.app/" title="Portfólio"><img src="./assets/ui/portfolio.svg" width="40" height="40" alt="Portfólio" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/pethersonzada/" title="LinkedIn"><img src="./assets/ui/linkedin.svg" width="40" height="40" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:pethersonzada@gmail.com" title="E-mail"><img src="./assets/ui/gmail.svg" width="40" height="40" alt="E-mail" /></a>&nbsp;
-  <a href="https://www.instagram.com/pethersonzada/" title="Instagram"><img src="./assets/ui/instagram.svg" width="40" height="40" alt="Instagram" /></a>
+  <a href="https://petherson.dev" title="Portfólio"><img src="./assets/ui/badge-portfolio.svg" width="170" height="30" alt="Portfólio: petherson.dev" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/pethersonzada/" title="LinkedIn"><img src="./assets/ui/badge-linkedin.svg" width="86" height="30" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:pethersonzada@gmail.com" title="E-mail"><img src="./assets/ui/badge-email.svg" width="72" height="30" alt="E-mail" /></a>
 </p>
 
 Construo sistemas web, aplicativos mobile e automações operacionais de ponta a ponta, da interface às regras de negócio.
