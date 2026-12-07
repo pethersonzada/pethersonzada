@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner-clean-v3.svg" width="100%" alt="Petherson: desenvolvedor Full Stack, da interface à infraestrutura" />
+  <img src="./assets/banner.svg" width="100%" alt="Miguel Petherson | Desenvolvedor Full Stack Júnior | Java, Spring Boot, TypeScript, React, Next.js e PostgreSQL" />
 </p>
 
 <p align="center">
