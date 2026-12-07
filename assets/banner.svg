@@ -1,41 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">Miguel Petherson — Desenvolvedor Full Stack Júnior</title>
-  <desc id="desc">Do app Android à API Java. Java, Spring Boot, TypeScript, React, Next.js, PostgreSQL. Portfólio: petherson.dev. Card com configuração TypeScript.</desc>
-  <defs>
-    <clipPath id="frame">
-      <rect x="0.5" y="0.5" width="1199" height="319" rx="16"/>
-    </clipPath>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#4D3B32" stroke-width="0.7"/>
-      <circle cx="0" cy="0" r="1" fill="#685044"/>
-    </pattern>
-  </defs>
-  <g clip-path="url(#frame)">
-    <rect width="1200" height="320" fill="#171210"/>
-    <rect x="720" width="480" height="320" fill="url(#grid)" opacity="0.22"/>
-    <g fill="none" stroke="#362B26" stroke-width="1" opacity="0.8">
-      <path d="M0 280H24V320 M1120 0V24H1200 M1180 320V296H1200"/>
-    </g>
-    <path d="M48 55H104" stroke="#C86D51" stroke-width="2" stroke-linecap="round"/>
-    <text x="48" y="86" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" letter-spacing="1.6" fill="#C86D51">DO APP ANDROID À API JAVA</text>
-    <text x="48" y="147" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" fill="#F6F2EA">Miguel Petherson</text>
-    <text x="48" y="185" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="20" fill="#D6CFC7">Desenvolvedor Full Stack Júnior</text>
-    <path d="M48 211H704" stroke="#362B26" stroke-width="1"/>
-    <text x="48" y="241" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#B8AFA6" xml:space="preserve" textLength="665" lengthAdjust="spacingAndGlyphs">Java • Spring Boot • TypeScript • React • Next.js • PostgreSQL  |  petherson.dev</text>
-    <g>
-      <rect x="744.5" y="42.5" width="407" height="235" rx="12" fill="#211A17" stroke="#362B26"/>
-      <path d="M745 82H1151" stroke="#362B26" stroke-width="1"/>
-      <text x="764" y="67" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#B8AFA6">engineer.ts</text>
-      <text x="1132" y="67" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1" fill="#C86D51">TS</text>
-      <g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#F6F2EA" xml:space="preserve">
-        <text x="764" y="109"><tspan fill="#C86D51">const</tspan> engineer = {</text>
-        <text x="764" y="133">  <tspan fill="#E4B58B">focus</tspan>: <tspan fill="#D9A56F">'Full Stack End-to-End'</tspan>,</text>
-        <text x="764" y="157">  <tspan fill="#E4B58B">stack</tspan>: [<tspan fill="#D9A56F">'Java', 'Spring Boot',</tspan></text>
-        <text x="764" y="181">          <tspan fill="#D9A56F">'TypeScript', 'React'</tspan>],</text>
-        <text x="764" y="205">  <tspan fill="#E4B58B">portfolio</tspan>: <tspan fill="#D9A56F">'petherson.dev'</tspan></text>
-        <text x="764" y="229">};</text>
-      </g>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Miguel Petherson</title>
+  <desc id="desc">Bezerros, PE, Brasil. Desenvolvedor Full Stack Júnior. Java, Spring Boot, TypeScript, React, Next.js, PostgreSQL. petherson.dev.</desc>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="#F6F2EA" stroke="#DFD6C5" stroke-width="1"/>
+  <path d="M56 57V243" fill="none" stroke="#8C3B2B" stroke-width="2"/>
+  <text x="82" y="74" font-family="ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.5" fill="#8C3B2B">BEZERROS, PE • BRASIL</text>
+  <text x="79" y="143" font-family="Georgia, serif" font-size="60" font-weight="700" fill="#2B1810">Miguel Petherson</text>
+  <text x="82" y="182" font-family="system-ui, 'Segoe UI', Arial, sans-serif" font-size="23" fill="#4A352C">Desenvolvedor Full Stack Júnior</text>
+  <text x="82" y="239" font-family="ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#6B5349" xml:space="preserve">Java • Spring Boot • TypeScript • React • Next.js • PostgreSQL   |   petherson.dev</text>
+  <g fill="none" stroke="#E5DEC9" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true">
+    <path d="M933 150H996M1024 150H1087"/>
+    <rect x="905" y="136" width="28" height="28" rx="3"/>
+    <rect x="996" y="136" width="28" height="28" rx="3"/>
+    <rect x="1087" y="136" width="28" height="28" rx="3"/>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="319" rx="16" fill="none" stroke="#2E2420" stroke-width="1"/>
 </svg>
