@@ -9,7 +9,7 @@
   <a href="https://www.instagram.com/pethersonzada/" title="Instagram"><img src="./assets/ui/instagram.svg" width="40" height="40" alt="Instagram" /></a>
 </p>
 
-Construo sistemas web, aplicativos mobile e automações operacionais de ponta a ponta, da interface às regras de negócio.
+Sou estudante de Análise e Desenvolvimento de Sistemas, técnico em Redes de Computadores e desenvolvedor Full Stack Júnior. Construo aplicações web e mobile, APIs, integrações e automações de infraestrutura. Busco estágio ou vaga júnior em desenvolvimento de software, backend ou cloud.
 
 ## Projetos em destaque
 
@@ -21,8 +21,8 @@ Construo sistemas web, aplicativos mobile e automações operacionais de ponta a
     </td>
     <td align="left" valign="middle">
       <strong>BeVans</strong><br />
-      Gestão de transporte universitário com otimização de rotas e rastreamento em tempo real.<br />
-      <a href="https://github.com/pethersonzada/bevans-frontend">Mobile</a> · <a href="https://github.com/pethersonzada/bevans-backend">API</a> · <a href="https://github.com/pethersonzada/bevans-webapp">WebApp</a> · <a href="https://github.com/pethersonzada/bevans-agente">Agente</a><br />
+      Sistema de transporte universitário com presença, viagens e roteirização. Piloto em validação.<br />
+      <a href="https://github.com/pethersonzada/bevans-frontend">Android e Web (monorepo)</a> · <a href="https://github.com/pethersonzada/bevans-backend">API</a> · <a href="https://github.com/pethersonzada/bevans-agente">Agente</a><br />
       <sub>React Native, Expo, Spring Boot, Next.js, PostgreSQL, OR-Tools</sub>
     </td>
   </tr>
@@ -62,6 +62,15 @@ Construo sistemas web, aplicativos mobile e automações operacionais de ponta a
 </table>
 </div>
 
+## Infraestrutura, automação e IA
+
+- **MCP administrativo:** integração de ferramentas privadas ao ChatGPT, permissões OAuth por escopo, isolamento de serviços Linux, diagnóstico e backup PostgreSQL. Ensaio de restauração do BeVans registrado com sucesso.
+- **AI Video Creator:** projeto em desenvolvimento de storyboard, processamento audiovisual e persistência de projetos. FastAPI, PostgreSQL e experimentos de renderização; validação integral em andamento.
+- **Distribuição privada Android:** arquitetura candidata de atualização assinada e autenticada, com verificação de integridade e bloqueio durante viagens. Homologação física e publicação pendentes.
+- [OCI Instance Hunter](https://github.com/pethersonzada/oci-instance-hunter): automação de provisionamento com Python e GitHub Actions.
+
+Estudos de caso e contato: [petherson.dev](https://petherson.dev). Os ambientes e componentes administrativos privados não são divulgados.
+
 ## Stack
 
 <p align="center">
@@ -73,7 +82,7 @@ Construo sistemas web, aplicativos mobile e automações operacionais de ponta a
 <p align="center">
   <strong>Visão Computacional, Cloud &amp; Ferramentas</strong><br />
   <img src="https://skillicons.dev/icons?i=opencv,tensorflow,docker,githubactions,git,linux&amp;theme=dark&amp;perline=6" width="288" alt="OpenCV, TensorFlow, Docker, GitHub Actions, Git e Linux" /><br />
-  <img src="https://skillicons.dev/icons?i=aws,figma,postman&amp;theme=dark&amp;perline=3" width="144" alt="AWS, Figma e Postman" />
+  <img src="https://skillicons.dev/icons?i=figma,postman&amp;theme=dark&amp;perline=3" width="144" alt="Figma e Postman" />
 </p>
 
 <p align="center">
