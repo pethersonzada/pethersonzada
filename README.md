@@ -83,17 +83,37 @@ Construo sistemas web, aplicativos mobile e automações operacionais de ponta a
 
 ## Stack
 
-
 <p align="center">
-  <strong>Desenvolvimento &amp; Dados</strong><br />
-  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,java&amp;theme=dark&amp;perline=6" width="288" alt="TypeScript, JavaScript, Next.js, React, Tailwind CSS e Java" /><br />
-  <img src="https://skillicons.dev/icons?i=spring,python,fastapi,postgres,firebase,supabase&amp;theme=dark&amp;perline=6" width="288" alt="Spring Boot, Python, FastAPI, PostgreSQL, Firebase e Supabase" />
+  <strong>Linguagens</strong><br />
+  <img src="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,bash&amp;theme=dark&amp;perline=6" width="288" alt="java, kotlin, python, ts, js, bash" /><br />
+  <sub>SQL</sub>
 </p>
 
 <p align="center">
-  <strong>Visão Computacional, Cloud &amp; Ferramentas</strong><br />
-  <img src="https://skillicons.dev/icons?i=opencv,tensorflow,docker,githubactions,git,linux&amp;theme=dark&amp;perline=6" width="288" alt="OpenCV, TensorFlow, Docker, GitHub Actions, Git e Linux" /><br />
-  <img src="https://skillicons.dev/icons?i=aws,figma,postman&amp;theme=dark&amp;perline=3" width="144" alt="AWS, Figma e Postman" />
+  <strong>Frontend &amp; Mobile</strong><br />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&amp;theme=dark&amp;perline=6" width="288" alt="react, nextjs, html, css, tailwind, vite" /><br />
+  <img src="https://skillicons.dev/icons?i=androidstudio,threejs&amp;theme=dark&amp;perline=6" width="96" alt="androidstudio, threejs" /><br />
+  <sub>React Native · Expo · Expo Router · Jetpack Compose · Android SDK · Material 3</sub>
+</p>
+
+<p align="center">
+  <strong>Backend &amp; Dados</strong><br />
+  <img src="https://skillicons.dev/icons?i=spring,nestjs,fastapi,nodejs,postgres,sqlite&amp;theme=dark&amp;perline=6" width="288" alt="spring, nestjs, fastapi, nodejs, postgres, sqlite" /><br />
+  <img src="https://skillicons.dev/icons?i=prisma,hibernate,firebase&amp;theme=dark&amp;perline=6" width="144" alt="prisma, hibernate, firebase" /><br />
+  <sub>REST · JPA · SQLAlchemy · Alembic · Flyway</sub>
+</p>
+
+<p align="center">
+  <strong>Cloud &amp; DevOps</strong><br />
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,linux,git,github,vercel&amp;theme=dark&amp;perline=6" width="288" alt="docker, githubactions, linux, git, github, vercel" /><br />
+  <sub>Oracle Cloud Infrastructure · Caddy · systemd</sub>
+</p>
+
+<p align="center">
+  <strong>Processamento &amp; Ferramentas</strong><br />
+  <img src="https://skillicons.dev/icons?i=opencv,wasm,gradle,maven,jest,vitest&amp;theme=dark&amp;perline=6" width="288" alt="opencv, wasm, gradle, maven, jest, vitest" /><br />
+  <img src="https://skillicons.dev/icons?i=postman,figma&amp;theme=dark&amp;perline=6" width="96" alt="postman, figma" /><br />
+  <sub>FFmpeg · ONNX Runtime · OR-Tools · Mapbox · JUnit · Pytest · Playwright</sub>
 </p>
 
 <p align="center">
