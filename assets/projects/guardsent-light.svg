@@ -1,5 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/guardsent.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/projects/guardsent-light.svg" />
-  <img src="./assets/projects/guardsent-light.svg" width="48" height="48" alt="Logo de Guardsent" />
-</picture>
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <rect width="108" height="108" rx="22" fill="#FFFFFF"/>
+  <path fill="#000000" d="M53.90,22.00 L42.02,28.50 L30.07,33.89 L30.00,52.37 L30.28,56.02 L31.76,61.81 L34.08,67.12 L37.17,72.12 L40.26,75.92 L44.69,80.29 L54.04,86.95 L60.16,82.90 L64.94,78.86 L69.16,74.34 L72.39,69.82 L75.41,63.95 L77.03,59.11 L77.80,54.75 L77.87,49.12 L52.14,49.12 L52.14,57.05 L70.00,57.29 L67.96,62.44 L64.17,68.23 L59.24,73.31 L53.97,77.19 L49.26,73.70 L45.11,69.74 L41.46,64.98 L39.28,60.94 L37.31,54.12 L37.24,39.68 L46.38,35.80 L54.18,31.67 L61.64,35.80 L70.63,39.60 L70.77,44.76 L77.87,44.76 L77.87,33.89 L69.02,30.01 Z"/>
+</svg>
