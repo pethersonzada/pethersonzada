@@ -12,7 +12,7 @@
 
 Construo sistemas web, aplicativos mobile e automações operacionais de ponta a ponta, da interface às regras de negócio.
 
-## Projetos em destaque
+<!-- ## Projetos em destaque
 
 Projetos que desenvolvo para resolver problemas reais, explorar arquiteturas e transformar ideias em aplicações funcionais.
 
@@ -136,7 +136,7 @@ Sistema experimental de reconhecimento facial local para registro de presença, 
 [Studio](https://github.com/pethersonzada/face-recognition-frontend/tree/migration/unified-studio) · [Desktop](https://github.com/pethersonzada/face-recognition-desktop) · [API](https://github.com/pethersonzada/face-recognition-backend)
 
 ---
-
+-->
 ## Stack
 
 <p align="center">
