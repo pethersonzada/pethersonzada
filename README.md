@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="./assets/header-editorial.svg" width="100%" alt="Miguel Petherson | Desenvolvedor Full Stack Júnior | Java, Spring Boot, TypeScript, React, Next.js e PostgreSQL" />
 </p>
@@ -141,35 +140,43 @@ Sistema experimental de reconhecimento facial local para registro de presença, 
 
 <p align="center">
   <strong>Linguagens</strong><br />
-  <img src="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,bash&amp;theme=dark&amp;perline=6" width="288" alt="Java, Kotlin, Python, TypeScript, JavaScript e Bash" /><br />
-  <sub>SQL</sub>
+  <img src="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,bash&amp;theme=dark&amp;perline=6" width="288" alt="Java, Kotlin, Python, TypeScript, JavaScript e Bash" />
 </p>
 
 <p align="center">
   <strong>Frontend &amp; Mobile</strong><br />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&amp;theme=dark&amp;perline=6" width="288" alt="React, Next.js, HTML, CSS, Tailwind e Vite" /><br />
-  <img src="https://skillicons.dev/icons?i=androidstudio,threejs&amp;theme=dark&amp;perline=6" width="96" alt="Android Studio e Three.js" /><br />
-  <sub>React Native · Expo · Expo Router · Jetpack Compose · Android SDK · Material 3</sub>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite,androidstudio,threejs&amp;theme=dark&amp;perline=8" width="384" alt="React, Next.js, HTML, CSS, Tailwind, Vite, Android Studio e Three.js" /><br />
+  <img src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/reactnative/reactnative-original.svg" width="44" height="44" alt="React Native" title="React Native" />&nbsp;
+  <img src="https://cdn.simpleicons.org/expo/888888" width="44" height="44" alt="Expo" title="Expo" />&nbsp;
+  <img src="https://cdn.simpleicons.org/jetpackcompose/4285F4" width="44" height="44" alt="Jetpack Compose" title="Jetpack Compose" />&nbsp;
+  <img src="https://cdn.simpleicons.org/android/3DDC84" width="44" height="44" alt="Android SDK" title="Android SDK" />&nbsp;
+  <img src="https://cdn.simpleicons.org/materialdesign/9E7BFF" width="44" height="44" alt="Material 3" title="Material 3" />
 </p>
 
 <p align="center">
   <strong>Backend &amp; Dados</strong><br />
-  <img src="https://skillicons.dev/icons?i=spring,nestjs,fastapi,nodejs,postgres,sqlite&amp;theme=dark&amp;perline=6" width="288" alt="Spring Boot, NestJS, FastAPI, Node.js, PostgreSQL e SQLite" /><br />
-  <img src="https://skillicons.dev/icons?i=prisma,hibernate,firebase&amp;theme=dark&amp;perline=6" width="144" alt="Prisma, Hibernate e Firebase" /><br />
-  <sub>REST · JPA · SQLAlchemy · Alembic · Flyway</sub>
+  <img src="https://skillicons.dev/icons?i=spring,nestjs,fastapi,nodejs,postgres,sqlite,prisma,hibernate&amp;theme=dark&amp;perline=8" width="384" alt="Spring Boot, NestJS, FastAPI, Node.js, PostgreSQL, SQLite, Prisma e Hibernate" /><br />
+  <img src="https://skillicons.dev/icons?i=firebase&amp;theme=dark" width="48" alt="Firebase" />&nbsp;
+  <img src="https://cdn.simpleicons.org/sqlalchemy/D71F00" width="44" height="44" alt="SQLAlchemy" title="SQLAlchemy" />&nbsp;
+  <img src="https://cdn.simpleicons.org/flyway/CC0200" width="44" height="44" alt="Flyway" title="Flyway" />
 </p>
 
 <p align="center">
   <strong>Cloud &amp; DevOps</strong><br />
   <img src="https://skillicons.dev/icons?i=docker,githubactions,linux,git,github,vercel&amp;theme=dark&amp;perline=6" width="288" alt="Docker, GitHub Actions, Linux, Git, GitHub e Vercel" /><br />
-  <sub>Oracle Cloud Infrastructure · Caddy · systemd</sub>
+  <img src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/oracle/oracle-original.svg" width="44" height="44" alt="Oracle Cloud" title="Oracle Cloud" />&nbsp;
+  <img src="https://cdn.simpleicons.org/caddy/1F88C0" width="44" height="44" alt="Caddy" title="Caddy" />
 </p>
 
 <p align="center">
   <strong>Processamento &amp; Ferramentas</strong><br />
-  <img src="https://skillicons.dev/icons?i=opencv,wasm,gradle,maven,jest,vitest&amp;theme=dark&amp;perline=6" width="288" alt="OpenCV, WebAssembly, Gradle, Maven, Jest e Vitest" /><br />
-  <img src="https://skillicons.dev/icons?i=postman,figma&amp;theme=dark&amp;perline=6" width="96" alt="Postman e Figma" /><br />
-  <sub>FFmpeg · ONNX Runtime · OR-Tools · Mapbox · JUnit · Pytest · Playwright</sub>
+  <img src="https://skillicons.dev/icons?i=opencv,wasm,gradle,maven,jest,vitest,postman,figma&amp;theme=dark&amp;perline=8" width="384" alt="OpenCV, WebAssembly, Gradle, Maven, Jest, Vitest, Postman e Figma" /><br />
+  <img src="https://cdn.simpleicons.org/ffmpeg/3FA73F" width="44" height="44" alt="FFmpeg" title="FFmpeg" />&nbsp;
+  <img src="https://cdn.simpleicons.org/onnx/888888" width="44" height="44" alt="ONNX Runtime" title="ONNX Runtime" />&nbsp;
+  <img src="https://cdn.simpleicons.org/mapbox/888888" width="44" height="44" alt="Mapbox" title="Mapbox" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/junit/junit-original.svg" width="44" height="44" alt="JUnit" title="JUnit" />&nbsp;
+  <img src="https://cdn.simpleicons.org/pytest/0A9EDC" width="44" height="44" alt="Pytest" title="Pytest" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/playwright/playwright-original.svg" width="44" height="44" alt="Playwright" title="Playwright" />
 </p>
 
 <p align="center">
