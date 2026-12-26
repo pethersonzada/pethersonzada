@@ -146,43 +146,37 @@ Sistema experimental de reconhecimento facial local para registro de presença, 
   </tr>
   <tr>
     <td><strong>Frontend &amp; Mobile</strong></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite,androidstudio,threejs&amp;theme=dark&amp;perline=8" width="320" alt="React, Next.js, HTML, CSS, Tailwind, Vite, Android Studio e Three.js" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite,androidstudio,threejs&amp;theme=dark&amp;perline=8" width="320" alt="React, Next.js, HTML, CSS, Tailwind, Vite, Android Studio e Three.js" /><br />
+      <img src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/reactnative/reactnative-original.svg" width="30" height="30" alt="React Native" title="React Native" />&nbsp;
+      <img src="https://cdn.simpleicons.org/expo/888888" width="30" height="30" alt="Expo" title="Expo" />&nbsp;
+      <img src="https://cdn.simpleicons.org/jetpackcompose/4285F4" width="30" height="30" alt="Jetpack Compose" title="Jetpack Compose" />&nbsp;
+      <img src="https://cdn.simpleicons.org/android/3DDC84" width="30" height="30" alt="Android SDK" title="Android SDK" />&nbsp;
+      <img src="https://cdn.simpleicons.org/materialdesign/9E7BFF" width="30" height="30" alt="Material 3" title="Material 3" /></td>
   </tr>
   <tr>
     <td><strong>Backend &amp; Dados</strong></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=spring,nestjs,fastapi,nodejs,postgres,sqlite,prisma,hibernate&amp;theme=dark&amp;perline=8" width="320" alt="Spring Boot, NestJS, FastAPI, Node.js, PostgreSQL, SQLite, Prisma e Hibernate" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=spring,nestjs,fastapi,nodejs,postgres,sqlite,prisma,hibernate&amp;theme=dark&amp;perline=8" width="320" alt="Spring Boot, NestJS, FastAPI, Node.js, PostgreSQL, SQLite, Prisma e Hibernate" /><br />
+      <img src="https://skillicons.dev/icons?i=firebase&amp;theme=dark" width="30" alt="Firebase" />&nbsp;
+      <img src="https://cdn.simpleicons.org/sqlalchemy/D71F00" width="30" height="30" alt="SQLAlchemy" title="SQLAlchemy" />&nbsp;
+      <img src="https://cdn.simpleicons.org/flyway/CC0200" width="30" height="30" alt="Flyway" title="Flyway" /></td>
   </tr>
   <tr>
     <td><strong>Cloud &amp; DevOps</strong></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=docker,githubactions,linux,git,github,vercel&amp;theme=dark&amp;perline=8" width="240" alt="Docker, GitHub Actions, Linux, Git, GitHub e Vercel" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=docker,githubactions,linux,git,github,vercel&amp;theme=dark&amp;perline=8" width="240" alt="Docker, GitHub Actions, Linux, Git, GitHub e Vercel" /><br />
+      <img src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/oracle/oracle-original.svg" width="30" height="30" alt="Oracle Cloud" title="Oracle Cloud" />&nbsp;
+      <img src="https://cdn.simpleicons.org/caddy/1F88C0" width="30" height="30" alt="Caddy" title="Caddy" /></td>
   </tr>
   <tr>
     <td><strong>Ferramentas</strong></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=opencv,wasm,gradle,maven,jest,vitest,postman,figma&amp;theme=dark&amp;perline=8" width="320" alt="OpenCV, WebAssembly, Gradle, Maven, Jest, Vitest, Postman e Figma" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=opencv,wasm,gradle,maven,jest,vitest,postman,figma&amp;theme=dark&amp;perline=8" width="320" alt="OpenCV, WebAssembly, Gradle, Maven, Jest, Vitest, Postman e Figma" /><br />
+      <img src="https://cdn.simpleicons.org/ffmpeg/3FA73F" width="30" height="30" alt="FFmpeg" title="FFmpeg" />&nbsp;
+      <img src="https://cdn.simpleicons.org/onnx/888888" width="30" height="30" alt="ONNX Runtime" title="ONNX Runtime" />&nbsp;
+      <img src="https://cdn.simpleicons.org/mapbox/888888" width="30" height="30" alt="Mapbox" title="Mapbox" />&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/junit/junit-original.svg" width="30" height="30" alt="JUnit" title="JUnit" />&nbsp;
+      <img src="https://cdn.simpleicons.org/pytest/0A9EDC" width="30" height="30" alt="Pytest" title="Pytest" />&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/playwright/playwright-original.svg" width="30" height="30" alt="Playwright" title="Playwright" /></td>
   </tr>
 </table>
-
-<details>
-  <summary>Outras tecnologias</summary>
-  <p align="center">
-    <img src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/reactnative/reactnative-original.svg" width="30" height="30" alt="React Native" title="React Native" />&nbsp;
-    <img src="https://cdn.simpleicons.org/expo/888888" width="30" height="30" alt="Expo" title="Expo" />&nbsp;
-    <img src="https://cdn.simpleicons.org/jetpackcompose/4285F4" width="30" height="30" alt="Jetpack Compose" title="Jetpack Compose" />&nbsp;
-    <img src="https://cdn.simpleicons.org/android/3DDC84" width="30" height="30" alt="Android SDK" title="Android SDK" />&nbsp;
-    <img src="https://cdn.simpleicons.org/materialdesign/9E7BFF" width="30" height="30" alt="Material 3" title="Material 3" />&nbsp;
-    <img src="https://skillicons.dev/icons?i=firebase&amp;theme=dark" width="30" alt="Firebase" />&nbsp;
-    <img src="https://cdn.simpleicons.org/sqlalchemy/D71F00" width="30" height="30" alt="SQLAlchemy" title="SQLAlchemy" />&nbsp;
-    <img src="https://cdn.simpleicons.org/flyway/CC0200" width="30" height="30" alt="Flyway" title="Flyway" />&nbsp;
-    <img src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/oracle/oracle-original.svg" width="30" height="30" alt="Oracle Cloud" title="Oracle Cloud" />&nbsp;
-    <img src="https://cdn.simpleicons.org/caddy/1F88C0" width="30" height="30" alt="Caddy" title="Caddy" />&nbsp;
-    <img src="https://cdn.simpleicons.org/ffmpeg/3FA73F" width="30" height="30" alt="FFmpeg" title="FFmpeg" />&nbsp;
-    <img src="https://cdn.simpleicons.org/onnx/888888" width="30" height="30" alt="ONNX Runtime" title="ONNX Runtime" />&nbsp;
-    <img src="https://cdn.simpleicons.org/mapbox/888888" width="30" height="30" alt="Mapbox" title="Mapbox" />&nbsp;
-    <img src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/junit/junit-original.svg" width="30" height="30" alt="JUnit" title="JUnit" />&nbsp;
-    <img src="https://cdn.simpleicons.org/pytest/0A9EDC" width="30" height="30" alt="Pytest" title="Pytest" />&nbsp;
-    <img src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/playwright/playwright-original.svg" width="30" height="30" alt="Playwright" title="Playwright" />
-  </p>
-</details>
 
 <p align="center">
   <img src="./assets/github-stats/languages.svg" width="350" alt="Linguagens mais utilizadas por volume de código em repositórios públicos próprios" />
