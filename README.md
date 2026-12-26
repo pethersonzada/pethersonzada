@@ -138,30 +138,29 @@ Sistema experimental de reconhecimento facial local para registro de presença, 
 -->
 ## Stack
 
-<p align="center">
-  <strong>Linguagens</strong><br />
-  <img src="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,bash&amp;theme=dark&amp;perline=6" width="240" alt="Java, Kotlin, Python, TypeScript, JavaScript e Bash" />
-</p>
-
-<p align="center">
-  <strong>Frontend &amp; Mobile</strong><br />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite,androidstudio,threejs&amp;theme=dark&amp;perline=8" width="320" alt="React, Next.js, HTML, CSS, Tailwind, Vite, Android Studio e Three.js" />
-</p>
-
-<p align="center">
-  <strong>Backend &amp; Dados</strong><br />
-  <img src="https://skillicons.dev/icons?i=spring,nestjs,fastapi,nodejs,postgres,sqlite,prisma,hibernate&amp;theme=dark&amp;perline=8" width="320" alt="Spring Boot, NestJS, FastAPI, Node.js, PostgreSQL, SQLite, Prisma e Hibernate" />
-</p>
-
-<p align="center">
-  <strong>Cloud &amp; DevOps</strong><br />
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,linux,git,github,vercel&amp;theme=dark&amp;perline=6" width="240" alt="Docker, GitHub Actions, Linux, Git, GitHub e Vercel" />
-</p>
-
-<p align="center">
-  <strong>Ferramentas</strong><br />
-  <img src="https://skillicons.dev/icons?i=opencv,wasm,gradle,maven,jest,vitest,postman,figma&amp;theme=dark&amp;perline=8" width="320" alt="OpenCV, WebAssembly, Gradle, Maven, Jest, Vitest, Postman e Figma" />
-</p>
+<table align="center">
+  <tr><th align="left">Categoria</th><th align="center">Tecnologias</th></tr>
+  <tr>
+    <td><strong>Linguagens</strong></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,bash&amp;theme=dark&amp;perline=8" width="240" alt="Java, Kotlin, Python, TypeScript, JavaScript e Bash" /></td>
+  </tr>
+  <tr>
+    <td><strong>Frontend &amp; Mobile</strong></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite,androidstudio,threejs&amp;theme=dark&amp;perline=8" width="320" alt="React, Next.js, HTML, CSS, Tailwind, Vite, Android Studio e Three.js" /></td>
+  </tr>
+  <tr>
+    <td><strong>Backend &amp; Dados</strong></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=spring,nestjs,fastapi,nodejs,postgres,sqlite,prisma,hibernate&amp;theme=dark&amp;perline=8" width="320" alt="Spring Boot, NestJS, FastAPI, Node.js, PostgreSQL, SQLite, Prisma e Hibernate" /></td>
+  </tr>
+  <tr>
+    <td><strong>Cloud &amp; DevOps</strong></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=docker,githubactions,linux,git,github,vercel&amp;theme=dark&amp;perline=8" width="240" alt="Docker, GitHub Actions, Linux, Git, GitHub e Vercel" /></td>
+  </tr>
+  <tr>
+    <td><strong>Ferramentas</strong></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=opencv,wasm,gradle,maven,jest,vitest,postman,figma&amp;theme=dark&amp;perline=8" width="320" alt="OpenCV, WebAssembly, Gradle, Maven, Jest, Vitest, Postman e Figma" /></td>
+  </tr>
+</table>
 
 <details>
   <summary>Outras tecnologias</summary>
