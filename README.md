@@ -137,7 +137,7 @@ Sistema experimental de reconhecimento facial local para registro de presença, 
 ---
 -->
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pethersonzada&amp;theme=github_dark" width="390" alt="Estatísticas do GitHub de Miguel Petherson" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pethersonzada&amp;theme=github_dark" width="280" alt="Estatísticas do GitHub de Miguel Petherson" />
   <img src="https://streak-stats.demolab.com?user=pethersonzada&amp;theme=github-dark-blue&amp;hide_border=true&amp;locale=pt_BR" width="390" alt="Sequência de contribuições de Miguel Petherson no GitHub" />
 </p>
 
