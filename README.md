@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header-editorial.svg" width="100%" alt="Miguel Petherson | Desenvolvedor Full Stack Júnior | Java, Spring Boot, TypeScript, React, Next.js e PostgreSQL" />
+  <img src="./assets/header-editorial.png" width="100%" alt="Miguel Petherson | Desenvolvedor Full Stack Júnior | Java, Spring Boot, TypeScript, React, Next.js e PostgreSQL" />
 </p>
 
 <p align="center">
