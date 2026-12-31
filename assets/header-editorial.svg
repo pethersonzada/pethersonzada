@@ -1,16 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Miguel Petherson</title>
-  <desc id="desc">Bezerros, PE, Brasil. Desenvolvedor Full Stack Júnior. Java, Spring Boot, TypeScript, React, Next.js, PostgreSQL. petherson.dev.</desc>
-  <rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="#F6F2EA" stroke="#DFD6C5" stroke-width="1"/>
-  <path d="M56 57V243" fill="none" stroke="#8C3B2B" stroke-width="2"/>
-  <text x="82" y="74" font-family="ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.5" fill="#8C3B2B">BEZERROS, PE • BRASIL</text>
-  <text x="79" y="143" font-family="Georgia, serif" font-size="60" font-weight="700" fill="#2B1810">Miguel Petherson</text>
-  <text x="82" y="182" font-family="system-ui, 'Segoe UI', Arial, sans-serif" font-size="23" fill="#4A352C">Desenvolvedor Full Stack Júnior</text>
-  <text x="82" y="239" font-family="ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#6B5349" xml:space="preserve">Java • Spring Boot • TypeScript • React • Next.js • PostgreSQL   |   petherson.dev</text>
-  <g fill="none" stroke="#E5DEC9" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true">
-    <path d="M933 150H996M1024 150H1087"/>
-    <rect x="905" y="136" width="28" height="28" rx="3"/>
-    <rect x="996" y="136" width="28" height="28" rx="3"/>
-    <rect x="1087" y="136" width="28" height="28" rx="3"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400" role="img" aria-labelledby="title desc">
+<title id="title">Miguel Petherson</title><desc id="desc">Desenvolvedor Full Stack. Java, Spring Boot, TypeScript, React, Next.js, PostgreSQL. Bezerros, PE, Brasil. petherson.dev.</desc>
+<rect width="1600" height="400" rx="12" fill="#141419"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle">
+<text x="800" y="128" font-size="76" font-weight="780" letter-spacing="-2.5" fill="#f2f1f8">Miguel Petherson</text>
+<text x="800" y="190" font-size="43" font-weight="600" fill="#c2b7ff">Desenvolvedor Full Stack</text>
+<text x="800" y="252" font-size="30" fill="#f2f1f8">Java <tspan fill="#c2b7ff">·</tspan> Spring Boot <tspan fill="#c2b7ff">·</tspan> TypeScript <tspan fill="#c2b7ff">·</tspan> React <tspan fill="#c2b7ff">·</tspan> Next.js <tspan fill="#c2b7ff">·</tspan> PostgreSQL</text>
+<text x="750" y="315" text-anchor="end" font-size="27" fill="#f2f1f8">Bezerros, PE · Brasil</text><text x="850" y="315" text-anchor="start" font-size="27" fill="#f2f1f8">petherson.dev</text>
+</g><path d="M800 290v34" stroke="#c2b7ff" stroke-width="2"/><g fill="none" stroke="#c2b7ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M465 300a10 10 0 0 1 20 0c0 8-10 17-10 17s-10-9-10-17z"/><circle cx="475" cy="300" r="3"/><path d="M822 306l7-7a6 6 0 0 1 8 8l-5 5m-7-8-7 7a6 6 0 0 0 8 8l5-5"/></g>
 </svg>
